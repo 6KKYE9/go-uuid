@@ -1,12 +1,15 @@
 // go-uuid 生成 RFC 4122 版本 4 的 UUID（只用标准库 crypto/rand）。
 // 子命令：
-//   (无参数)        生成一个 UUID v4
-//   -n <数量>       批量生成
-//   -prefix <字符串>  每行前缀
+//
+//	(无参数)        生成一个 UUID v4
+//	-n <数量>       批量生成
+//	-prefix <字符串>  每行前缀
+//
 // 例：
-//   go run .
-//   go run . -n 5
-//   go run . -n 3 -prefix order_
+//
+//	go run .
+//	go run . -n 5
+//	go run . -n 3 -prefix order_
 package main
 
 import (
